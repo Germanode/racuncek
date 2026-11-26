@@ -3,45 +3,119 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Računček · Pravilnik o zasebnosti</title>
+<title>Računček · Pravilnik o zasebnosti / Privacy Policy</title>
 <style>
-  :root { --bg: #f1f5f9; --fg: #0f172a; --accent: #16a34a; }
-  @media (prefers-color-scheme: dark) { :root { --bg: #0f172a; --fg: #f1f5f9; --accent: #4ade80; } }
-  body { background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, sans-serif; max-width: 720px; margin: 0 auto; padding: 24px 16px; }
-  h1, h2 { color: var(--accent); }
-  hr { border: 0; border-top: 1px solid currentColor; opacity: .2; margin: 32px 0; }
+  :root { --bg: #f8f6f1; --card: #ffffff; --fg: #1e293b; --muted: #64748b; --line: #e4dfd3; --brand: #2563eb; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f172a; --card: #162033; --fg: #e2e8f0; --muted: #a6b7cc; --line: #293852; --brand: #60a5fa; }
+  }
+  * { box-sizing: border-box; }
+  body { background: var(--bg); color: var(--fg); font: 15px/1.6 system-ui, -apple-system, sans-serif; max-width: 780px; margin: 0 auto; padding: 24px 16px 48px; }
+  main { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 24px 26px; }
+  h1 { margin: 8px 0 8px; font-size: 24px; }
+  h2 { margin: 22px 0 8px; font-size: 17px; }
+  ul { margin: 6px 0 12px; padding-left: 20px; display: grid; gap: 6px; }
+  a { color: var(--brand); }
+  .muted { color: var(--muted); }
+  .lang { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 16px; }
+  .lang a { padding: 7px 14px; border-radius: 10px; border: 1.5px solid var(--line); text-decoration: none; font-weight: 700; color: var(--fg); }
+  hr { border: 0; border-top: 2px solid var(--line); margin: 30px 0; }
+  code { font-family: ui-monospace, Consolas, monospace; font-size: 13px; }
 </style>
 </head>
 <body>
-<h1>Računček · Pravilnik o zasebnosti</h1>
-<p>Zadnja posodobitev: 25. november 2026</p>
+<main>
+  <nav class="lang">
+    <a href="#sl">Slovenščina (SL)</a>
+    <a href="#en">English (EN)</a>
+    <a href="https://racuncek.laevis.net/?p=privacy">racuncek.laevis.net</a>
+  </nav>
 
-<h2>Povzetek</h2>
-<p>Računček ne zbira, ne pošilja na strežnike in ne deli nobenih osebnih podatkov. Aplikacija deluje povsem brez internetne povezave in nima dovoljenja za dostop do interneta.</p>
+  <article id="sl" lang="sl">
+    <h1>Pravilnik o zasebnosti — Računček</h1>
+    <p class="muted">Zadnja posodobitev: 26. november 2026</p>
 
-<h2>Podatki na napravi</h2>
-<p>Napredek pri dnevnem izzivu (današnji računi, odgovori in rezultat) ter moduli, ki jih izberejo starši, so shranjeni samo na napravi, da otrok lahko nadaljuje, kjer je ostal. Ti podatki nikoli ne zapustijo naprave in se izbrišejo ob odstranitvi aplikacije. Android jih lahko vključi v osebno varnostno kopijo naprave, skladno z vašimi nastavitvami varnostnega kopiranja.</p>
-<p>Risbe v polju »Zapis računa« se ne shranjujejo.</p>
+    <h2>1. Upravljavec osebnih podatkov in kontakt</h2>
+    <p>Upravljavec osebnih podatkov v smislu Splošne uredbe o varstvu podatkov (Uredba (EU) 2016/679 — <strong>GDPR</strong>) in Zakona o varstvu osebnih podatkov (<strong>ZVOP-2</strong>) je <strong>Laevis Development</strong> (aplikacija Računček in spletni portal <code>racuncek.laevis.net</code>). Kontakt za vsa vprašanja in uveljavljanje pravic: <a href="mailto:dev@laevis.net">dev@laevis.net</a>.</p>
 
-<h2>Dovoljenja</h2>
-<p>Aplikacija ne zahteva dostopa do interneta, stikov, lokacije, kamere, mikrofona, datotek ali drugih osebnih podatkov.</p>
+    <h2>2. Način delovanja aplikacije (brez povezave ali s starševskim računom)</h2>
+    <ul>
+      <li><strong>Brez povezave (privzeto):</strong> Če telefona ne povežete s spletnim portalom, aplikacija ne pošilja nobenih podatkov na strežnik. Napredek trenutnega dneva in izbrani moduli ostanejo samo lokalno na napravi ter se izbrišejo ob odstranitvi aplikacije (Android lahko lokalne nastavitve vključi v vašo sistemsko varnostno kopijo, šifrirani žeton sinhronizacije <code>racuncek_sync.xml</code> pa je iz varnostnih kopij izključen). Risbe prstnega zapisa (»Zapis računa«) so začasne in se nikoli ne shranjujejo ali pošiljajo.</li>
+      <li><strong>Neobvezni spletni pregled za starše:</strong> Dovoljenje <code>INTERNET</code> se uporabi izključno takrat, ko starš ustvari in potrdi račun na <code>racuncek.laevis.net</code> ter v aplikaciji pod <em>Za starše → Poveži</em> vnese 9-mestno povezovalno kodo.</li>
+    </ul>
 
-<h2>Oglasi in nakupi</h2>
-<p>Aplikacija ne prikazuje oglasov in ne ponuja nakupov v aplikaciji.</p>
+    <h2>3. Katere podatke obdelujemo, namen in pravna podlaga</h2>
+    <ul>
+      <li><strong>Starševski račun (GDPR čl. 6(1)(b) — izvajanje storitve):</strong> e-poštni naslov (za prijavo, potrditev računa, menjavo e-pošte in ponastavitev gesla), kriptografsko zgoščeno geslo (<code>password_hash</code>, nikoli v čistem besedilu), po želji vklop Google Authenticator 2FA (skrivni ključ TOTP, časovni korak proti ponovitvi ter zgoščene enkratne rezervne kode) in čas ustvaritve računa.</li>
+      <li><strong>Povezane otrokove naprave (GDPR čl. 6(1)(b)):</strong> proizvajalec in model naprave (do 60 znakov, npr. <code>Samsung SM-A546B</code>), ime ali vzdevek otroka po izbiri starša (priporočamo uporabo samo imena ali vzdevka), povezovalna koda (enkratna 15-minutna ali večkratna koda otroka), zgoščeni dostopni žeton (SHA-256), čas zadnje sinhronizacije ter zgoščena koda starševskega načina, če jo starš nastavi (PBKDF2-SHA256).</li>
+      <li><strong>Rezultati reševanja računov (GDPR čl. 6(1)(b)):</strong> datum, časovni žig, zaporedna številka poskusa, kategorija (<code>+</code>, <code>−</code>, <code>×</code>, <code>÷</code>), oba člena računa, pravilen odgovor, napačni številski vnosi in končni status (<code>CORRECT</code> / <code>FAILED</code>). Podatki se uporabljajo izključno za prikaz napredka, koledarja nalepk in statistično prepoznavanje šibkih računskih kombinacij za starše.</li>
+      <li><strong>Varnost, zaščita pred zlorabami in sejni piškotek (GDPR čl. 6(1)(f) — zakoniti interes):</strong> začasni zapis naslova IP za omejevanje poskusov prijave (največ 10 neuspelih poskusov na 15 minut, samodejni izbris po 24 urah), standardni dostopni/napakovni dnevniki spletnega strežnika ter izključno nujni sejni piškotek <code>racuncek_sid</code> (<code>HttpOnly</code>, <code>Secure</code>, <code>SameSite=Lax</code>). Spletna stran in aplikacija <strong>ne uporabljata oglaševalskih, analitičnih ali sledilnih piškotkov ter ne vsebujeta oglasov ali nakupov v aplikaciji</strong>.</li>
+    </ul>
 
-<h2>Otroci</h2>
-<p>Računček je namenjen otrokom. Od nikogar, tudi od otrok, ne zbira nobenih podatkov. Del »Za starše« je zaščiten z vprašanjem za odrasle.</p>
+    <h2>4. Varstvo otrok (GDPR čl. 8 in ZVOP-2)</h2>
+    <p>Aplikacija je zasnovana za osnovnošolske otroke (približno 8–9 let). Otrok ne more sam ustvariti računa ali vklopiti pošiljanja podatkov: registracija zahteva potrditev statusa starša ali skrbnika ter potrditev e-poštnega naslova pred povezavo naprave, nastavitve v aplikaciji pa so ločene za vrati <em>Za starše</em>. Otrokovega profila ne uporabljamo za trženje, profiliranje v komercialne namene ali samodejno odločanje s pravnimi učinki (čl. 22 GDPR).</p>
 
-<h2>Kontakt</h2>
-<p>Za vprašanja o tem pravilniku uporabite e-poštni naslov razvijalca, ki je naveden na strani aplikacije v Googlu Play.</p>
+    <h2>5. Prejemniki podatkov, hramba in prenosi v tretje države</h2>
+    <p>Podatkov ne prodajamo in ne posredujemo oglaševalcem ali posrednikom podatkov. Baza podatkov (MariaDB) teče na strežniku upravljavca. Za zaščito prometa HTTPS se uporablja <strong>Cloudflare</strong> (standardne pogodbene klavzule / EU-US Data Privacy Framework), za pošiljanje zahtevanih varnostnih sporočil pa izključno konfigurirani ponudnik SMTP.</p>
+    <ul>
+      <li><strong>Podatki računa, naprav in rezultatov:</strong> hranijo se do preklica oz. izbrisa s strani starša. Ob izbrisu računa (<em>Moj račun → Izbriši račun in vse podatke</em>) se vsi podatki takoj trajno izbrišejo.</li>
+      <li><strong>Začasni varnostni podatki:</strong> žetoni za ponastavitev gesla potečejo po 1 uri, žetoni za potrditev/menjavo e-pošte po 24 urah, enkratne povezovalne kode po 15 minutah, zapisi IP za omejevanje poskusov pa se izbrišejo po 24 urah.</li>
+    </ul>
 
-<hr>
+    <h2>6. Vaše pravice po GDPR</h2>
+    <ul>
+      <li><strong>Dostop in prenosljivost (čl. 15 in 20):</strong> izvoz vseh rezultatov v CSV kadar koli v <em>Moj račun → Prenesi CSV</em>.</li>
+      <li><strong>Popravek (čl. 16):</strong> urejanje imena otroka, e-pošte, gesla in 2FA neposredno v portalu.</li>
+      <li><strong>Izbris / pozaba (čl. 17):</strong> takojšnji trajni izbris računa in vseh podatkov v <em>Moj račun</em> ali prek <a href="mailto:dev@laevis.net">dev@laevis.net</a>.</li>
+      <li><strong>Preklic in omejitev obdelave (čl. 7(3), 18, 21):</strong> odklop naprave v aplikaciji ali portalu (<em>Odklopi telefon</em>) takoj ustavi pošiljanje.</li>
+      <li><strong>Pritožba nadzornemu organu (čl. 77):</strong> Informacijski pooblaščenec RS (Dunajska cesta 22, 1000 Ljubljana, <a href="mailto:gp.ip@ip-rs.si">gp.ip@ip-rs.si</a>, <a href="https://www.ip-rs.si/" target="_blank" rel="noopener">ip-rs.si</a>) ali drug pristojni organ EU.</li>
+    </ul>
+  </article>
 
-<h1>Računček · Privacy Policy</h1>
-<p>Last updated: 25 November 2026</p>
-<p>Računček does not collect, upload or share any personal data. The app works fully offline and does not have the internet permission.
-The daily challenge progress and the modules chosen by parents are stored only on the device and are deleted when the app is uninstalled; Android may include them in your personal device backup according to your settings.
-Drawings in the scratch pad are not saved. The app requests no access to contacts, location, camera, microphone or files, shows no ads and offers no in-app purchases.
-The app is designed for children and collects no data from anyone, including children. Questions: use the developer contact email shown on the app's Google Play page.</p>
+  <hr>
+
+  <article id="en" lang="en">
+    <h1>Privacy Policy — Računček</h1>
+    <p class="muted">Last updated: 26 November 2026</p>
+
+    <h2>1. Data Controller &amp; Contact</h2>
+    <p>The data controller under the EU General Data Protection Regulation (Regulation (EU) 2016/679 — <strong>GDPR</strong>) and the Slovenian Personal Data Protection Act (<strong>ZVOP-2</strong>) is <strong>Laevis Development</strong> (the Računček Android app and parent web portal <code>racuncek.laevis.net</code>). Contact: <a href="mailto:dev@laevis.net">dev@laevis.net</a>.</p>
+
+    <h2>2. How the App Works (Offline Mode vs. Optional Parent Link)</h2>
+    <ul>
+      <li><strong>Offline by default:</strong> Unless a parent links the device to the web portal, Računček sends no data to any server. Current daily progress and selected math modules remain locally on the device and are removed upon uninstallation (Android system backup may include local progress per your device settings; encrypted sync credentials in <code>racuncek_sync.xml</code> are excluded from backups). Finger scratch-pad drawings are temporary and never saved or uploaded.</li>
+      <li><strong>Optional parent web portal:</strong> The <code>INTERNET</code> permission is used strictly after a parent registers and verifies an account on <code>racuncek.laevis.net</code> and enters a 9-digit pairing code under <em>Za starše → Poveži</em>.</li>
+    </ul>
+
+    <h2>3. Data Collected, Purposes &amp; Legal Bases</h2>
+    <ul>
+      <li><strong>Parent account (Art. 6(1)(b) GDPR — performance of a service):</strong> email address (for login, account verification, verified email changes, and password resets), hashed password (<code>password_hash</code>, never stored in plaintext), optional Google Authenticator 2FA secret (TOTP, replay step counter, and hashed single-use recovery codes), and account creation timestamp.</li>
+      <li><strong>Linked child devices (Art. 6(1)(b) GDPR):</strong> device manufacturer/model label (up to 60 characters, e.g., <code>Samsung SM-A546B</code>), parent-supplied child display name or nickname (we recommend using only a first name or alias), pairing codes (one-time 15-minute codes or optional persistent child codes), SHA-256 Bearer token hash, last-sync timestamp, and optional parental-gate PIN hash (PBKDF2-SHA256).</li>
+      <li><strong>Arithmetic exercise results (Art. 6(1)(b) GDPR):</strong> date, timestamp, attempt number, category (<code>+</code>, <code>−</code>, <code>×</code>, <code>÷</code>), operands, correct answer, wrong numeric guesses, and completion status (<code>CORRECT</code> / <code>FAILED</code>). Used exclusively to render progress charts, sticker calendars, and error-pattern insights for the parent.</li>
+      <li><strong>Security, rate limiting &amp; session cookie (Art. 6(1)(f) GDPR — legitimate interest):</strong> temporary client IP addresses for brute-force protection (capped at 10 failed attempts per 15 minutes and purged after 24 hours), standard HTTP server logs, and a strictly necessary session cookie <code>racuncek_sid</code> (<code>HttpOnly</code>, <code>Secure</code>, <code>SameSite=Lax</code>). We use <strong>zero advertising, analytics, or tracking cookies, display no ads, and offer no in-app purchases</strong>.</li>
+    </ul>
+
+    <h2>4. Children's Privacy (Art. 8 GDPR &amp; Google Play Families)</h2>
+    <p>Računček is designed for primary school children (~8–9 years old). Children cannot register accounts or enable cloud sync themselves: creating a parent account requires affirmative parent/guardian consent and email verification before any device can pair, and in-app settings sit behind an adult/PIN-gated <em>Za starše</em> screen. We collect no contacts, precise location, camera, microphone, or advertising IDs, and perform no commercial profiling or automated legal decision-making (Art. 22 GDPR).</p>
+
+    <h2>5. Recipients, Storage &amp; Transfers</h2>
+    <p>We never sell personal data or share it with advertisers or data brokers. Application data is stored in a MariaDB database on the controller's server. <strong>Cloudflare</strong> provides HTTPS/TLS termination and DDoS protection (subject to Standard Contractual Clauses / EU-US Data Privacy Framework), and our configured SMTP provider delivers requested transactional verification and password-reset emails.</p>
+
+    <h2>6. Data Retention</h2>
+    <ul>
+      <li><strong>Account, devices &amp; results:</strong> kept until deleted by the parent. Using <em>Moj račun → Izbriši račun in vse podatke</em> immediately cascade-deletes the account, linked devices, codes, 2FA secrets, and all exercise results.</li>
+      <li><strong>Temporary security records:</strong> password-reset tokens expire in 1 hour, email-verification/change tokens in 24 hours, one-time pairing codes in 15 minutes, and IP rate-limit entries are deleted after 24 hours.</li>
+    </ul>
+
+    <h2>7. Your GDPR Rights</h2>
+    <ul>
+      <li><strong>Access &amp; Portability (Art. 15 &amp; 20):</strong> download all stored results anytime as CSV via <em>Moj račun → Prenesi CSV</em>.</li>
+      <li><strong>Rectification (Art. 16):</strong> update child names, email address, password, or 2FA directly in the portal.</li>
+      <li><strong>Erasure ("Right to be Forgotten", Art. 17):</strong> self-delete your entire account and data in <em>Moj račun</em> or email <a href="mailto:dev@laevis.net">dev@laevis.net</a>.</li>
+      <li><strong>Withdraw / Restrict / Object (Art. 7(3), 18, 21):</strong> unlink any device at any time via <em>Odklopi telefon</em> (or in-app <em>Odklopi</em>) to stop syncing immediately, or email <a href="mailto:dev@laevis.net">dev@laevis.net</a>.</li>
+      <li><strong>Complaint (Art. 77):</strong> lodge a complaint with the Information Commissioner of the Republic of Slovenia (<em>Informacijski pooblaščenec RS</em>, Dunajska cesta 22, 1000 Ljubljana, <a href="mailto:gp.ip@ip-rs.si">gp.ip@ip-rs.si</a>, <a href="https://www.ip-rs.si/" target="_blank" rel="noopener">ip-rs.si</a>) or your local EU supervisory authority.</li>
+    </ul>
+  </article>
+</main>
 </body>
 </html>
